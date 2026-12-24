@@ -40,7 +40,7 @@ motephat==0.0.3
 msgpack==0.5.6
 neovim==0.3.0
 numpy==1.16.2
-oauthlib==2.1.0
+oauthlib==4.0.1
 olefile==0.46
 pantilthat==0.0.7
 pbr==4.2.0
